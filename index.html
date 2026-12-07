@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<!-- Favicon (Tab Icon) -->
+<!-- Website Favicon (Tab Icon) -->
+    <link rel="icon" type="image/jpeg" href="1.jpg">
+    <link rel="apple-touch-icon" href="1.jpg">
+
+<!-- Open Graph & Link Preview Meta Tags (Formal) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://panhaai.github.io/wedding/">
+    <meta property="og:title" content="សិរីសួស្តី អាពាហ៍ពិពាហ៍ | សរ ធីម ＆ ថន ស៊ីនួន">
+    <meta property="og:description" content="សូមគោរពអញ្ជើញ ឯកឧត្តម លោកជំទាវ លោក លោកស្រី ភ្ញៀវកិត្តិយសទាំងអស់ ព្រមទាំងញាតិមិត្តជិតឆ្ងាយ មេត្តាអញ្ជើញចូលរួមជាអធិបតី និងជាកិត្តិយសដ៏ខ្ពង់ខ្ពស់ ដើម្បីប្រសិទ្ធពរជ័យ សិរីសួស្តី ក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ។">
+    <meta property="og:image" content="https://panhaai.github.io/wedding/1.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="សិរីសួស្តី អាពាហ៍ពិពាហ៍ | សរ ធីម ＆ ថន ស៊ីនួន">
+    <meta name="twitter:description" content="សូមគោរពអញ្ជើញ ឯកឧត្តម លោកជំទាវ លោក លោកស្រី ភ្ញៀវកិត្តិយសទាំងអស់ ព្រមទាំងញាតិមិត្តជិតឆ្ងាយ មេត្តាអញ្ជើញចូលរួមជាអធិបតី និងជាកិត្តិយសដ៏ខ្ពង់ខ្ពស់ ដើម្បីប្រសិទ្ធពរជ័យ សិរីសួស្តី ក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ។">
+    <meta name="twitter:image" content="https://panhaai.github.io/wedding/1.jpg">
+	
+<title>សិរីសួស្តី អាពាហ៍ពិពាហ៍ | Sor Thim &amp; Thon Sinoun</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Great+Vibes&family=Moul&family=Nokora:wght@400;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+
+
+	
+
+<script src="tailwindcss.3.4.17.css"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { 
+    'deep-maroon':'#800020','dark-maroon':'#4A000E','khmer-gold':'#D4AF37','khmer-gold-light':'#F3E5AB','khmer-gold-dark':'#AA820A','cream-bg':'#FFFDF8','sand-card':'#FAF7F2',
+    'rose-primary':'#7C3F4C','rose-dark':'#441E25','rose-gold':'#E5C158','rose-bg':'#FFF9FA',
+    'navy-primary':'#0F1E36','navy-dark':'#080E1C','navy-gold':'#D4AF37','navy-bg':'#F5F7FA'
+  },
+  fontFamily: { moul:['Moul','serif'], nokora:['Nokora','sans-serif'], battambang:['Battambang','sans-serif'], playfair:['Playfair Display','serif'], script:['Great Vibes','cursive'] }
+}}}
+</script>
+
+<style>
+
+  html { scroll-behavior: smooth; }
+  body { background-color:#3a0009; font-family:'Nokora',sans-serif; color:#333; overflow-x:hidden; transition: background-color 0.5s ease; position: relative; }
+  body.theme-rose { background-color:#3d1a20; }
+  body.theme-navy { background-color:#0b1322; }
+  
+  @keyframes shimmer { 0% { background-position:-200% 0; } 100% { background-position:200% 0; } }
+  .spinning { animation: spin 6s linear infinite; }
+  @keyframes spin { 100% { transform:rotate(360deg); } }
+  .kbach-corner-tl { top:-6px; left:-6px; }
+  .kbach-corner-tr { top:-6px; right:-6px; transform:rotate(90deg); }
+  .kbach-corner-br { bottom:-6px; right:-6px; transform:rotate(180deg); }
+  .kbach-corner-bl { bottom:-6px; left:-6px; transform:rotate(270deg); }
+  @keyframes fadeInUp { from { opacity:0; transform:translate(-50%,20px); } to { opacity:1; transform:translate(-50%,0); } }
+  .toast-animate { animation: fadeInUp .3s cubic-bezier(.175,.885,.32,1.275) forwards; }
+
+  /* ===== Frosted Glass Styles (Glassmorphism) ===== */
+  .glass-box {
+    background: rgba(255, 253, 248, 0.22) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.35) !important;
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.25) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  }
+  .glass-dark {
+    background: rgba(74, 0, 14, 0.5) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1.5px solid rgba(212, 175, 55, 0.6) !important;
+  }
+
+  /* ===== Animated photo background ===== */
+  #photo-bg { position:fixed; inset:0; z-index:0; overflow:hidden; background:#3a0009; transition: background 0.5s ease; }
+  body.theme-rose #photo-bg { background:#3d1a20; }
+  body.theme-navy #photo-bg { background:#0b1322; }
+
+  #photo-bg .slide { position:absolute; inset:-6%; background-size:cover; background-position:center top; opacity:0; will-change:transform,opacity;
+    animation: slideFade var(--cycle) ease-in-out infinite, slideDrift var(--cycle) ease-in-out infinite; animation-delay:var(--delay); }
+  @keyframes slideFade { 0% { opacity:0; } 8%,28% { opacity:1; } 38%,100% { opacity:0; } }
+  @keyframes slideDrift { 0% { transform:scale(1.02) translate3d(0,0,0); } 40%,100% { transform:scale(1.14) translate3d(-2%,-1.5%,0); } }
+  #photo-bg::after { content:""; position:absolute; inset:0; pointer-events:none;
+    background: radial-gradient(ellipse at 50% 0%, rgba(212,175,55,.28), transparent 55%), linear-gradient(180deg, rgba(74,0,14,.55), rgba(58,0,9,.72)); }
+  
+  /* ===== Gate: Romantic Heart Blossom Expansion Reveal ===== */
+  #envelope-modal {
+    position: fixed; inset: 0; z-index: 50; overflow: hidden;
+    background-image: url('1.jpg'); background-size: cover; background-position: center top;
+    transition: transform 2.4s cubic-bezier(0.77, 0, 0.175, 1), opacity 2s ease-in-out;
+    transform: scale(1);
+    will-change: transform, opacity;
+  }
+  
+  #envelope-modal::before {
+    content: ""; position: absolute; inset: -20%; background-image: url('1.jpg'); background-size: cover; background-position: center top;
+    transition: filter 2s ease; z-index: 1;
+  }
+  #envelope-modal::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2;
+    background: radial-gradient(ellipse at 50% 30%, rgba(212,175,55,.35), transparent 55%), linear-gradient(180deg, rgba(30,0,5,.88) 0%, rgba(45,0,8,.78) 50%, rgba(15,0,2,.95) 100%);
+  }
+  
+  #envelope-modal.opening {
+    transform: scale(8);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .gate { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #F3E5AB; }
+  .gate > * { transition: opacity 0.8s ease, transform 0.8s ease; }
+  .opening .gate { opacity: 0; transform: scale(0.8); pointer-events: none; }
+
+  .gate-title { font-family: 'Moul', serif; font-size: 20px; color: #FFDF73; margin-top: 8px; text-shadow: 0 2px 8px rgba(0,0,0,0.9); }
+  .gate-subtitle { font-family: 'Great Vibes', cursive; font-size: 32px; color: #FFFDF8; margin: 2px 0 6px 0; }
+  .gate-names { font-size: 14px; font-weight: 700; color: #F3E5AB; background: rgba(40, 0, 8, 0.65); padding: 6px 20px; border-radius: 99px; border: 1px solid rgba(212,175,55,0.5); box-shadow: 0 4px 15px rgba(0,0,0,0.4); }
+
+  .lotus { width: min(220px, 55vw); margin-bottom: 8px; animation: lotusFloat 4s ease-in-out infinite; filter: drop-shadow(0 0 18px rgba(212,175,55,0.8)); }
+  @keyframes lotusFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  
+  .gate-btn { 
+    margin-top: 24px; padding: 14px 38px; border-radius: 999px; border: 1.5px solid #D4AF37; color: #FFFDF8; font-family: 'Moul', serif; font-size: 13px;
+    background: linear-gradient(90deg,#800020,#B38728,#800020); background-size: 200% 100%; animation: shimmer 4s infinite; cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5); transition: transform 0.3s ease; position: relative; z-index: 10;
+  }
+  .gate-btn:hover { transform: scale(1.05); }
+
+  header h1 { 
+    background: linear-gradient(90deg,#800020 0%,#800020 35%,#D4AF37 50%,#800020 65%,#800020 100%); 
+    background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: titleShine 5s linear infinite;
+  }
+  @keyframes titleShine { from { background-position:150% 0; } to { background-position:-150% 0; } }
+
+  .hero-kb { animation:kenburns 18s ease-in-out infinite alternate; transform-origin:50% 20%; }
+  @keyframes kenburns { from { transform:scale(1); } to { transform:scale(1.12); } }
+  .hero-sweep::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(115deg,transparent 40%,rgba(243,229,171,.38) 50%,transparent 60%);
+    transform:translateX(-120%); animation:sweep 6s ease-in-out 2s infinite; }
+  @keyframes sweep { 0% { transform:translateX(-120%); } 35%,100% { transform:translateX(120%); } }
+
+  .rv    { opacity:0; transform:translateY(36px);  transition:opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+  .rv-l { opacity:0; transform:translateX(-46px); transition:opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .rv-r { opacity:0; transform:translateX(46px);  transition:opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .rv-z { opacity:0; transform:scale(.85);        transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+  .rv.in,.rv-l.in,.rv-r.in,.rv-z.in { opacity:1; transform:none; }
+  .tl-dot { transform:translateX(-50%) scale(0) !important; transition:transform .5s cubic-bezier(.3,1.8,.5,1); } .tl-dot.in { transform:translateX(-50%) scale(1) !important; }
+
+  .qr-glow { animation:qrGlow 3s ease-in-out infinite; }
+  @keyframes qrGlow { 0%,100% { box-shadow:0 0 0 0 rgba(212,175,55,0); } 50% { box-shadow:0 0 28px 6px rgba(212,175,55,.45); } }
+  .float-y { display:inline-block; animation:floatY 3s ease-in-out infinite; }
+  @keyframes floatY { 0%,100% { transform:translateY(0) rotate(-4deg); } 50% { transform:translateY(-8px) rotate(4deg); } }
+
+  /* ===== Floating Decorative Birds, Flowers & Floating Heart Photo Bubbles ===== */
+  @keyframes floatBird {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    50% { transform: translate(15px, -18px) rotate(5deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+  @keyframes floatFlower {
+    0% { transform: translateY(0) rotate(0deg) scale(1); }
+    50% { transform: translateY(-10px) rotate(8deg) scale(1.05); }
+    100% { transform: translateY(0) rotate(0deg) scale(1); }
+  }
+  @keyframes floatHeartPhoto {
+    0% { transform: translateY(0px) rotate(-3deg) scale(1); opacity: 0.85; }
+    50% { transform: translateY(-25px) rotate(4deg) scale(1.08); opacity: 1; }
+    100% { transform: translateY(0px) rotate(-3deg) scale(1); opacity: 0.85; }
+  }
+  .decor-bird {
+    animation: floatBird 6s ease-in-out infinite;
+    filter: drop-shadow(0 2px 8px rgba(212,175,55,0.6));
+  }
+  .decor-flower {
+    animation: floatFlower 5s ease-in-out infinite;
+    filter: drop-shadow(0 2px 8px rgba(212,175,55,0.6));
+  }
+  .floating-heart-photo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 2px solid #D4AF37;
+    object-fit: cover;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    animation: floatHeartPhoto 7s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  /* ===== Real Falling/Floating Flower Petals Animation ===== */
+  @keyframes fallPetals {
+    0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0; }
+    20% { opacity: 0.9; }
+    80% { opacity: 0.9; }
+    100% { transform: translateY(105vh) translateX(60px) rotate(360deg); opacity: 0; }
+  }
+  .flower-petal {
+    position: fixed;
+    top: -50px;
+    z-index: 25;
+    pointer-events: none;
+    animation: fallPetals linear infinite;
+    filter: drop-shadow(0 2px 4px rgba(212,175,55,0.4));
+  }
+  
+  
+  #envelope-modal {
+    position: fixed; inset: 0; z-index: 50; overflow: hidden;
+    background-image: url('1.jpg'); background-size: cover; background-position: center top;
+    transition: transform 1.5s cubic-bezier(0.77, 0, 0.175, 1), opacity 1s ease-in-out;
+    transform: scale(1);
+    will-change: transform, opacity;
+}
+
+</style>
+</head>
+
+<body class="min-h-screen flex flex-col justify-between selection:bg-khmer-gold selection:text-deep-maroon">
+
+<!-- Real Falling Flower Petals Generated dynamically or styled -->
+<div class="flower-petal text-khmer-gold text-sm" style="left: 10%; animation-duration: 8s; animation-delay: 0s;"><i class="fa-solid fa-spa"></i></div>
+<div class="flower-petal text-pink-300 text-xs" style="left: 25%; animation-duration: 11s; animation-delay: 2s;"><i class="fa-solid fa-spa"></i></div>
+<div class="flower-petal text-khmer-gold-light text-base" style="left: 45%; animation-duration: 9s; animation-delay: 1s;"><i class="fa-solid fa-spa"></i></div>
+<div class="flower-petal text-pink-200 text-sm" style="left: 65%; animation-duration: 12s; animation-delay: 3s;"><i class="fa-solid fa-spa"></i></div>
+<div class="flower-petal text-khmer-gold text-xs" style="left: 85%; animation-duration: 10s; animation-delay: 1.5s;"><i class="fa-solid fa-spa"></i></div>
+
+<!-- Floating Heart Photo Bubbles across screen -->
+<div class="fixed top-12 left-3 z-30 hidden sm:block">
+  <img src="2.jpg" class="floating-heart-photo" style="animation-delay: 0s;" alt="Couple Floating Bubble">
+</div>
+<div class="fixed top-1/3 right-3 z-30 hidden sm:block">
+  <img src="3.JPG" class="floating-heart-photo" style="animation-delay: 2.5s;" alt="Couple Floating Bubble">
+</div>
+<div class="fixed bottom-20 left-4 z-30 hidden sm:block">
+  <img src="4.jpg" class="floating-heart-photo" style="animation-delay: 1.2s;" alt="Couple Floating Bubble">
+</div>
+<div class="fixed bottom-1/4 right-4 z-30 hidden sm:block">
+  <img src="5.jpg" class="floating-heart-photo" style="animation-delay: 3.8s;" alt="Couple Floating Bubble">
+</div>
+
+<div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-deep-maroon text-khmer-gold-light border-2 border-khmer-gold px-5 py-2.5 rounded-full shadow-2xl text-xs font-bold flex items-center gap-2 toast-animate">
+  <i class="fa-solid fa-circle-check text-green-400 text-sm"></i><span id="toast-message">បានចម្លងលេខគណនី!</span>
+</div>
+
+<!-- GATE: Romantic Heart Blossom Expansion Reveal -->
+<div id="envelope-modal">
+  <div class="gate">
+    <!-- Floating Love Birds & Blooming Flowers Icons on Gate -->
+    <div class="absolute top-8 left-8 text-khmer-gold text-2xl decor-bird"><i class="fa-solid fa-dove"></i></div>
+    <div class="absolute top-12 right-10 text-khmer-gold text-xl decor-flower"><i class="fa-solid fa-spa"></i></div>
+    
+    <svg class="lotus" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100 20C100 20 120 60 140 70C160 80 180 70 180 70C180 70 160 110 130 120C115 125 100 130 100 140C100 130 85 125 70 120C40 110 20 70 20 70C20 70 40 80 60 70C80 60 100 20 100 20Z" fill="#D4AF37" fill-opacity="0.95"/>
+      <path d="M100 40C100 40 112 70 125 80C138 90 155 85 155 85C155 85 140 115 115 120C105 122 100 125 100 135C100 125 95 122 85 120C60 115 45 85 45 85C45 85 62 90 75 80C88 70 100 40 100 40Z" fill="#F3E5AB"/>
+    </svg>
+    <h2 class="gate-title">សិរីសួស្តី អាពាហ៍ពិពាហ៍</h2>
+    <p class="gate-subtitle">Wedding E-Invitation</p>
+    <p class="gate-names"><i class="fa-solid fa-dove text-xs mr-1 text-khmer-gold"></i> សរ ធីម &amp; ថន ស៊ីនួន <i class="fa-solid fa-dove text-xs ml-1 text-khmer-gold scale-x-[-1] inline-block"></i></p>
+    <button class="gate-btn" id="gate-open"><i class="fa-solid fa-spa mr-2"></i>បើកលិខិតអញ្ជើញ</button>
+  </div>
+</div>
+
+<!-- Floating Controls (Language, Music) -->
+<div class="fixed top-4 right-4 z-40 flex items-center gap-2">
+
+  <button id="lang-btn" onclick="toggleLanguage()" class="bg-deep-maroon/90 text-khmer-gold-light border border-khmer-gold px-3 py-1.5 rounded-full shadow-lg text-xs font-bold hover:bg-khmer-gold hover:text-deep-maroon transition-all flex items-center gap-1.5 backdrop-blur-md">
+    <i class="fa-solid fa-globe"></i><span id="lang-indicator">EN</span>
+  </button>
+  <button id="music-btn" onclick="toggleAudio()" class="bg-deep-maroon/90 text-khmer-gold border border-khmer-gold w-9 h-9 rounded-full shadow-lg flex items-center justify-center hover:bg-khmer-gold hover:text-deep-maroon transition-all backdrop-blur-md relative">
+    <i id="music-icon" class="fa-solid fa-music text-xs"></i>
+    <span id="music-pulse" class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-green-500 rounded-full hidden"></span>
+  </button>
+</div>
+
+<audio id="bg-audio" loop preload="auto"><source src="song.mp3" type="audio/mpeg"></audio>
+
+<main class="w-full max-w-xl mx-auto sm:py-8 relative z-10">
+<div id="invitation-content" class="glass-box shadow-2xl relative overflow-hidden rounded-2xl p-4 sm:p-6">
+
+  <!-- kbach corners with delicate flower accents -->
+  <svg class="absolute kbach-corner-tl w-12 h-12 text-khmer-gold z-20 pointer-events-none" viewBox="0 0 100 100" fill="currentColor"><path d="M0,0 L40,0 C30,10 20,25 20,40 C20,20 10,10 0,0 Z M0,0 L0,40 C10,30 25,20 40,20 C20,20 10,10 0,0 Z"/><circle cx="15" cy="15" r="5"/></svg>
+  <svg class="absolute kbach-corner-tr w-12 h-12 text-khmer-gold z-20 pointer-events-none" viewBox="0 0 100 100" fill="currentColor"><path d="M0,0 L40,0 C30,10 20,25 20,40 C20,20 10,10 0,0 Z M0,0 L0,40 C10,30 25,20 40,20 C20,20 10,10 0,0 Z"/><circle cx="15" cy="15" r="5"/></svg>
+  <svg class="absolute kbach-corner-br w-12 h-12 text-khmer-gold z-20 pointer-events-none" viewBox="0 0 100 100" fill="currentColor"><path d="M0,0 L40,0 C30,10 20,25 20,40 C20,20 10,10 0,0 Z M0,0 L0,40 C10,30 25,20 40,20 C20,20 10,10 0,0 Z"/><circle cx="15" cy="15" r="5"/></svg>
+  <svg class="absolute kbach-corner-bl w-12 h-12 text-khmer-gold z-20 pointer-events-none" viewBox="0 0 100 100" fill="currentColor"><path d="M0,0 L40,0 C30,10 20,25 20,40 C20,20 10,10 0,0 Z M0,0 L0,40 C10,30 25,20 40,20 C20,20 10,10 0,0 Z"/><circle cx="15" cy="15" r="5"/></svg>
+
+  <div class="border-khmer-gold/60 relative">
+
+    <header class="text-center py-4 relative">
+      <!-- Decorative Floating Birds & Flowers near Header -->
+      <div class="absolute -top-2 left-4 text-khmer-gold text-lg decor-bird"><i class="fa-solid fa-dove"></i></div>
+      <div class="absolute -top-2 right-4 text-khmer-gold text-base decor-flower"><i class="fa-solid fa-spa"></i></div>
+
+      <div class="flex items-center justify-center mb-3">
+        <svg width="70" height="28" viewBox="0 0 100 40" fill="none"><path d="M50 0C52 10 60 18 70 20C60 22 52 30 50 40C48 30 40 22 30 20C40 18 48 10 50 0Z" fill="#D4AF37"/><circle cx="50" cy="20" r="4" fill="#800020"/><path d="M5 20H30M70 20H95" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h1 class="font-moul text-deep-maroon text-lg sm:text-2xl mb-1 pt-1 tracking-wide" data-km="សិរីសួស្តី អាពាហ៍ពិពាហ៍" data-en="ROYAL WEDDING INVITATION">សិរីសួស្តី អាពាហ៍ពិពាហ៍</h1>
+    </br>
+      <p class="font-script text-2xl font-bold sm:text-3xl text-khmer-gold mb-3" data-km="លិខិតអញ្ជើញ" data-en="Wedding E-Invitation">លិខិតអញ្ជើញ</p>
+      <p class="text-xs sm:text-sm text-white leading-relaxed px-2 mt-2 font-medium" data-km="យើងខ្ញុំមានកិត្តិយសសូមគោរពអញ្ជើញ ឯកឧត្តម លោកជំទាវ លោក លោកស្រី អ្នកនាងកញ្ញា ចូលរួមជាអធិបតី និងជាភ្ញៀវកិត្តិយស ក្នុងពិធីរៀបអាពាហ៍ពិពាហ៍ កូនប្រុស កូនស្រី របស់យើងខ្ញុំ" data-en="We have the honor to cordially invite Distinguished Guests, Relatives and Friends to celebrate the Wedding Ceremony of our Beloved Children.">យើងខ្ញុំមានកិត្តិយសសូមគោរពអញ្ជើញ ឯកឧត្តម លោកជំទាវ លោក លោកស្រី អ្នកនាងកញ្ញា ចូលរួមជាអធិបតី និងជាភ្ញៀវកិត្តិយស ក្នុងពិធីរៀបអាពាហ៍ពិពាហ៍ កូនប្រុស កូនស្រី របស់យើងខ្ញុំ</p>
+    </header>
+
+    <!-- Hero -->
+    <div id="hero" class="my-5 rounded-xl overflow-hidden border-2 border-khmer-gold shadow-lg relative group cursor-pointer hero-sweep rv-z" onclick="openLightbox('1.jpg','SSor Thim & Thon Sinoun')">
+      <img src="1.jpg" alt="Wedding Couple Featured Portrait" class="hero-kb w-full h-100 sm:h-100 object-cover object-top">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
+        <div class="text-white text-center w-full mb-12">
+          <p class="font-moul text-sm sm:text-base text-khmer-gold drop-shadow-md"><i class="fa-solid fa-dove mr-1"></i>សរ ធីម &amp; ថន ស៊ីនួន<i class="fa-solid fa-dove ml-1 scale-x-[-1] inline-block"></i></p>
+          <p class="text-[11px] text-white"><i class="fa-solid fa-spa mr-1 text-khmer-gold"></i>ខេត្តតាកែវ</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Parents + couple -->
+    <section class="my-6 glass-card p-4 rounded-xl text-center shadow-sm rv relative">
+      <div class="absolute top-2 right-3 text-khmer-gold text-lg decor-flower"><i class="fa-solid fa-spa"></i></div>
+      <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm border-b border-khmer-gold/30 pb-4">
+        <div class="border-r border-khmer-gold/30 pr-2">
+          <h4 class="font-moul text-deep-maroon text-[11px] sm:text-xs mb-2 leading-snug" data-km="លោកពុក អ្នកម្តាយ (ខាងប្រុស)" data-en="Groom's Parents">លោកពុក អ្នកម្តាយ (ខាងប្រុស)</h4>
+          <p class="font-bold text-white mb-0.5">លោក <span class="text-deep-maroon font-moul text-xs">សយ សរ</span></p>
+          <p class="font-bold text-white">លោកស្រី <span class="text-deep-maroon font-moul text-xs">ផាន ខន</span></p>
+        </div>
+        <div class="pl-2">
+          <h4 class="font-moul text-deep-maroon text-[11px] sm:text-xs mb-2 leading-snug" data-km="អ្នកម្តាយ (ខាងស្រី)" data-en="Bride's Parent">លោកពុក អ្នកម្តាយ (ខាងស្រី)</h4>
+          <p class="font-bold text-white mb-0.5">លោក <span class="text-deep-maroon font-moul text-xs">ណី បូរ</span></p>
+          <p class="font-bold text-white ">លោកស្រី <span class="text-deep-maroon font-moul text-xs">ឃឹម សាញ់</span></p>
+          
+        </div>
+      </div>
+      <div class="pt-5 pb-2">
+        <div class="inline-block border border-khmer-gold rounded-full px-4 py-1 bg-deep-maroon text-khmer-gold-light text-xs font-bold mb-3 shadow"><span data-km="កូនប្រុស & កូនស្រី" data-en="GROOM & BRIDE"><i class="fa-solid fa-dove text-xs mr-1 text-khmer-gold"></i>កូនប្រុស &amp; កូនស្រី<i class="fa-solid fa-dove text-xs ml-1 text-khmer-gold scale-x-[-1] inline-block"></i></span></div>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6 my-2">
+          <div class="text-center">
+            <span class="block text-xs text-white mb-0.5" data-km="កូនប្រុស" data-en="Groom">កូនប្រុស</span>
+            <h3 class="font-moul text-lg sm:text-xl text-deep-maroon" data-km="សរ ធីម" data-en="Sor Thim">សរ ធីម</h3>
+            <span class="font-script text-base text-khmer-gold-dark">Sor Thim</span>
+          </div>
+          <div class="w-9 h-9 rounded-full bg-khmer-gold/20 border border-khmer-gold flex items-center justify-center my-1"><span class="text-deep-maroon font-moul text-sm">&amp;</span></div>
+          <div class="text-center">
+            <span class="block text-xs text-white mb-0.5" data-km="កូនស្រី" data-en="Bride">កូនស្រី</span>
+            <h3 class="font-moul text-lg sm:text-xl text-deep-maroon" data-km="ថន ស៊ីនួន" data-en="Thon Sinoun">ថន ស៊ីនួន</h3>
+            <span class="font-script text-base text-khmer-gold-dark">Thon Sinoun</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="my-6 text-center glass-dark text-khmer-gold-light p-4 sm:p-5 rounded-2xl shadow-lg rv relative">
+      <div class="absolute top-3 left-4 text-khmer-gold text-lg decor-bird"><i class="fa-solid fa-dove"></i></div>
+      <h3 class="font-moul text-xs sm:text-sm text-khmer-gold mb-3 flex items-center justify-center gap-2"><i class="fa-regular fa-clock"></i><span data-km="រាប់ថយក្រោយឆ្ពោះទៅថ្ងៃមង្គលការ" data-en="COUNTDOWN TO OUR SPECIAL DAY">រាប់ថយក្រោយឆ្ពោះទៅថ្ងៃមង្គលការ</span></h3>
+      <div class="grid grid-cols-4 gap-2 sm:gap-3 text-center">
+        <div class="bg-dark-maroon/80 border border-khmer-gold/40 rounded-xl p-2"><span id="days" class="font-bold text-lg sm:text-2xl block text-khmer-gold">00</span><span class="text-[10px] sm:text-xs text-white" data-km="ថ្ងៃ" data-en="Days">ថ្ងៃ</span></div>
+        <div class="bg-dark-maroon/80 border border-khmer-gold/40 rounded-xl p-2"><span id="hours" class="font-bold text-lg sm:text-2xl block text-khmer-gold">00</span><span class="text-[10px] sm:text-xs text-white" data-km="ម៉ោង" data-en="Hours">ម៉ោង</span></div>
+        <div class="bg-dark-maroon/80 border border-khmer-gold/40 rounded-xl p-2"><span id="minutes" class="font-bold text-lg sm:text-2xl block text-khmer-gold">00</span><span class="text-[10px] sm:text-xs text-white" data-km="នាទី" data-en="Mins">នាទី</span></div>
+        <div class="bg-dark-maroon/80 border border-khmer-gold/40 rounded-xl p-2"><span id="seconds" class="font-bold text-lg sm:text-2xl block text-khmer-gold">00</span><span class="text-[10px] sm:text-xs text-white" data-km="វិនាទី" data-en="Secs">វិនាទី</span></div>
+      </div>
+      <p class="mt-3 text-xs text-khmer-gold-light border-t border-khmer-gold/30 pt-2.5"><i class="fa-solid fa-spa text-khmer-gold mr-1"></i>ថ្ងៃព្រហស្បតិ៍ ទី៣១ ខែធ្នូ ឆ្នាំ២០២៦ និងថ្ងៃសុក្រ ទី០១ ខែមករា ឆ្នាំ២០២៧<i class="fa-solid fa-spa text-khmer-gold ml-1"></i></p>
+    </section>
+
+    <!-- Program -->
+    <section class="my-8 rv">
+      <div class="text-center mb-6"><h3 class="font-moul text-deep-maroon text-base"><i class="fa-solid fa-dove text-xs mr-2 text-khmer-gold"></i>កម្មវិធីសិរីមង្គលអាពាហ៍ពិពាហ៍<i class="fa-solid fa-dove text-xs ml-2 text-khmer-gold scale-x-[-1] inline-block"></i></h3><div class="w-16 h-[2px] bg-khmer-gold mx-auto mt-1 draw"></div></div>
+      <div class="mb-8">
+        <div class="bg-deep-maroon text-khmer-gold text-center py-2 px-3 rounded-lg font-moul text-xs mb-6 shadow border border-khmer-gold"><i class="fa-solid fa-spa mr-1.5"></i>កម្មវិធីទី១៖ ថ្ងៃព្រហស្បតិ៍ ទី៣១ ខែធ្នូ ឆ្នាំ២០២៦</div>
+        <div id="tl-1" class="space-y-4 relative before:absolute before:inset-0 before:left-4 sm:before:left-1/2 before:w-0.5 before:bg-khmer-gold/40"></div>
+      </div>
+      <div class="mt-8">
+        <div class="bg-deep-maroon text-khmer-gold text-center py-2 px-3 rounded-lg font-moul text-xs mb-6 shadow border border-khmer-gold"><i class="fa-solid fa-spa mr-1.5"></i>កម្មវិធីទី២៖ ថ្ងៃសុក្រ ទី០១ ខែមករា ឆ្នាំ២០២៧</div>
+        <div id="tl-2" class="space-y-4 relative before:absolute before:inset-0 before:left-4 sm:before:left-1/2 before:w-0.5 before:bg-khmer-gold/40"></div>
+      </div>
+    </section>
+
+    <!-- Gallery (No Cards, Full Images) -->
+    <section class="my-8 rv">
+      <div class="text-center mb-6">
+        <h3 class="font-moul text-deep-maroon text-base" data-km="រូបភាពកម្រងអនុស្សាវរីយ៍" data-en="OUR MEMORIES GALLERY"><i class="fa-solid fa-spa text-xs mr-2 text-khmer-gold"></i>រូបភាពកម្រងអនុស្សាវរីយ៍<i class="fa-solid fa-spa text-xs ml-2 text-khmer-gold"></i></h3>
+        <div class="w-16 h-[2px] bg-khmer-gold mx-auto mt-1 draw"></div>
+      </div>
+      <div id="gallery" class="space-y-4"></div>
+    </section>
+	
+    <!-- Map -->
+    <section class="my-8 rv">
+      <div class="text-center mb-6"><h3 class="font-moul text-deep-maroon text-base" data-km="ទីតាំងកម្មវិធីមង្គលការ" data-en="WEDDING VENUE & LOCATION"><i class="fa-solid fa-dove text-xs mr-2 text-khmer-gold"></i>ទីតាំងកម្មវិធីមង្គលការ<i class="fa-solid fa-dove text-xs ml-2 text-khmer-gold scale-x-[-1] inline-block"></i></h3><div class="w-16 h-[2px] bg-khmer-gold mx-auto mt-1 draw"></div></div>
+      <div class="glass-card p-3 rounded-xl shadow-sm text-center space-y-3">
+        <div class="rounded-lg overflow-hidden border border-khmer-gold/40 h-48 relative">
+          <iframe src="https://www.google.com/maps?q=10.956324,104.820541&hl=en&z=16&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <h4 class="font-moul text-xs text-deep-maroon"><i class="fa-solid fa-spa text-khmer-gold mr-1"></i>ភូមិ ស្វាយអំពារ ឃុំ ស្រង៉ែ ស្រុក ទ្រាំង ខេត្ត តាកែវ</h4>
+        <a href="https://maps.app.goo.gl/EB7PdrqUvid4E8Y58" target="_blank" class="inline-flex items-center justify-center gap-2 bg-deep-maroon hover:bg-dark-maroon text-khmer-gold-light border border-khmer-gold text-xs font-bold py-2.5 px-5 rounded-xl shadow transition-all w-full"><i class="fa-solid fa-map-location-dot"></i><span data-km="បើកមើលក្នុង Google Maps" data-en="Open in Google Maps">បើកមើលក្នុង Google Maps</span></a>
+      </div>
+    </section>
+
+    <!-- Guestbook -->
+    <section class="my-8 glass-card p-4 rounded-xl shadow-sm text-left rv relative">
+      <div class="absolute top-3 right-4 text-khmer-gold decor-bird"><i class="fa-solid fa-dove"></i></div>
+      <div class="text-center mb-4">
+        <h3 class="font-moul text-deep-maroon text-sm" data-km="សៀវភៅសារជូនពរ" data-en="GUESTBOOK WISHES">សៀវភៅសារជូនពរ</h3>
+        <p class="text-[11px] text-white-600 mt-0.5" data-km="សូមទុកសារជូនពរដ៏ថ្លៃថ្លារបស់លោកអ្នកនៅទីនេះ" data-en="Leave your warm wishes for the couple here">សូមទុកសារជូនពរដ៏ថ្លៃថ្លារបស់លោកអ្នកនៅទីនេះ</p>
+      </div>
+      <form id="guestbook-form" onsubmit="submitWish(event)" class="space-y-3 mb-5">
+        <div><label class="block text-[11px] font-bold text-white-750 mb-1" data-km="ឈ្មោះរបស់អ្នក" data-en="Your Name">ឈ្មោះរបស់អ្នក</label><input type="text" id="guest-name" required placeholder="ឧ. លោក & អ្នកស្រី ..." class="w-full text-xs p-2.5 rounded-lg bg-white/70 border border-khmer-gold/40 focus:outline-none focus:border-khmer-gold"></div>
+        <div><label class="block text-[11px] font-bold text-white-750 mb-1" data-km="សារជូនពរ" data-en="Your Blessing Message">សារជូនពរ</label><textarea id="guest-message" required rows="2" placeholder="សូមជូនពរឱ្យ..." class="w-full text-xs p-2.5 rounded-lg bg-white/70 border border-khmer-gold/40 focus:outline-none focus:border-khmer-gold"></textarea></div>
+        <button type="submit" class="w-full bg-deep-maroon hover:bg-dark-maroon text-khmer-gold border border-khmer-gold text-xs font-bold py-2.5 rounded-lg shadow transition-all flex items-center justify-center gap-2"><i class="fa-solid fa-paper-plane"></i><span data-km="ផ្ញើសារជូនពរ" data-en="Send Wish">ផ្ញើសារជូនពរ</span></button>
+      </form>
+    </section>
+	
+	
+	
+	    <!-- Gift / QR -->
+    <section class="my-8 rv">
+      <div class="glass-dark p-5 sm:p-6 rounded-2xl text-white shadow-xl relative overflow-hidden">
+        <div class="absolute -top-3 right-4 text-khmer-gold text-xl decor-flower"><i class="fa-solid fa-spa"></i></div>
+        <div class="text-center mb-5 relative z-10">
+          <span class="text-3xl mb-1 inline-block float-y">🧧</span>
+          <h3 class="font-moul text-base sm:text-lg text-khmer-gold mb-1" data-km="កញ្ចប់ចំណងដៃឌីជីថល" data-en="DIGITAL GIFT ENVELOPE (QR PAY)">កញ្ចប់ចំណងដៃឌីជីថល</h3>
+          <p class="text-xs text-khmer-gold-light/90 max-w-sm mx-auto" data-km="លោកអ្នកអាចផ្ញើពរជ័យ និងចំណងដៃតាមរយៈ ABA / Bakong KHQR ទទួលបានយ៉ាងងាយស្រួល" data-en="Send your warm blessings and wedding gifts directly via ABA / Bakong KHQR">លោកអ្នកអាចផ្ញើពរជ័យ និងចំណងដៃតាមរយៈ ABA / Bakong KHQR ទទួលបានយ៉ាងងាយស្រួល</p>
+        </div>
+        <div class="glass-card text-white-850 p-4 rounded-xl border-2 border-khmer-gold max-w-xs mx-auto text-center shadow-2xl relative z-10">
+          <div class="flex items-center justify-between border-b border-khmer-gold/30 pb-2 mb-3"><span class="font-moul text-xs text-deep-maroon">ABA BANK</span><span class="bg-red-600 text-white text-[9px] font-bold px-2 py-0.5 rounded">KHQR</span></div>
+          <div onclick="openQRModal()" class="qr-glow cursor-pointer group relative bg-white p-2.5 rounded-lg border border-white-200 inline-block mb-3 transition-transform transform hover:scale-105">
+            <img src="QR.jpg" alt="ABA KHQR Code" class="w-44 h-44 mx-auto object-contain">
+            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity rounded-lg flex items-center justify-center text-white text-xs font-bold gap-1"><i class="fa-solid fa-expand"></i><span data-km="ពង្រីក" data-en="Enlarge">ពង្រីក</span></div>
+          </div>
+          <div class="text-center space-y-0.5 mb-3">
+            <p class="text-[10px] text-white uppercase tracking-wider">Account Name</p>
+            <p class="font-moul text-xs text-deep-maroon">SOR THIM / THON SINOUN</p>
+            <p class="text-[11px] font-bold text-white"><span class="acc-display"></span> (USD)</p>
+          </div>
+          <button onclick="copyAccNumber()" class="w-full bg-deep-maroon hover:bg-dark-maroon text-khmer-gold border border-khmer-gold text-xs font-bold py-2 px-3 rounded-lg shadow transition-all flex items-center justify-center gap-2"><i class="fa-regular fa-copy"></i><span data-km="ចម្លងលេខគណនី" data-en="Copy Account Number">ចម្លងលេខគណនី</span></button>
+        </div>
+        <p class="text-[11px] text-center text-khmer-gold-light/90 italic mt-4" data-km="សូមអរគុណយ៉ាងជ្រាលជ្រៅសម្រាប់ទឹកចិត្ត និងពរជ័យដ៏ថ្លៃថ្លា!" data-en="Thank you very much for your blessings and generosity!"><i class="fa-solid fa-dove text-khmer-gold mr-1"></i>សូមអរគុណយ៉ាងជ្រាលជ្រៅសម្រាប់ទឹកចិត្ត និងពរជ័យដ៏ថ្លៃថ្លា!<i class="fa-solid fa-dove text-khmer-gold ml-1 scale-x-[-1] inline-block"></i></p>
+      </div>
+    </section>
+
+
+
+
+    <footer class="text-center pt-6 border-t border-khmer-gold/40 mt-6 relative">
+      <div class="absolute top-2 left-6 text-khmer-gold decor-flower"><i class="fa-solid fa-spa"></i></div>
+      <div class="absolute top-2 right-6 text-khmer-gold decor-bird"><i class="fa-solid fa-dove"></i></div>
+      <div class="flex items-center justify-center mb-2"><svg width="40" height="16" viewBox="0 0 100 40" fill="none"><path d="M50 0C52 10 60 18 70 20C60 22 52 30 50 40C48 30 40 22 30 20C40 18 48 10 50 0Z" fill="#D4AF37"/></svg></div>
+      <p class="font-moul text-xs text-deep-maroon" data-km="សូមអរគុណយ៉ាងជ្រាលជ្រៅ!" data-en="THANK YOU!">សូមអរគុណយ៉ាងជ្រាលជ្រៅ!</p>
+      <p class="text-[10px] text-white mt-1">© 2026 Sor Thim &amp; Thon Sinoun Wedding</p>
+    </footer>
+  </div>
+</div>
+</main>
+
+<!-- QR modal -->
+<div id="qr-modal" class="fixed inset-0 z-50 bg-black/80 hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeQRModal()">
+  <div class="glass-card rounded-2xl p-5 max-w-xs w-full text-center relative shadow-2xl border-2 border-khmer-gold" onclick="event.stopPropagation()">
+    <button onclick="closeQRModal()" class="absolute top-3 right-3 w-8 h-8 bg-white/80 hover:bg-white rounded-full flex items-center justify-center text-white-800 font-bold"><i class="fa-solid fa-xmark"></i></button>
+    <h4 class="font-moul text-deep-maroon text-sm mb-3">ABA KHQR</h4>
+    <div class="bg-white p-3 rounded-xl border border-white inline-block mb-3"><img src="QR.jpg" alt="ABA KHQR Large" class="w-64 h-64 mx-auto object-contain"></div>
+    <p class="font-moul text-xs text-deep-maroon">SOR THIM / THON SINOUN</p>
+    <p class="text-xs text-white font-bold mt-1 acc-display"></p>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4 backdrop-blur-md" onclick="closeLightbox()">
+  <div class="relative max-w-2xl w-full text-center" onclick="event.stopPropagation()">
+    <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-white text-2xl font-bold p-2 hover:text-khmer-gold"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightbox-img" src="" alt="Zoomed Photo" class="max-h-[80vh] mx-auto rounded-xl border-2 border-khmer-gold shadow-2xl object-contain">
+    <p id="lightbox-caption" class="text-khmer-gold-light text-sm mt-3 font-moul"></p>
+  </div>
+</div>
+
+<script>
+/* ===================== SETTINGS ===================== */
+const PHOTOS   = ['5.jpg', '2.jpg', '3.JPG', '4.jpg'];
+const ACCOUNT  = '005907166';
+const WEDDING_DATE = 'January 01, 2027 17:00:00';
+/* ==================================================== */
+
+const $  = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const audio = $('#bg-audio');
+let isAudioPlaying = false;
+let currentLang = 'km';
+
+$$('.acc-display').forEach(el => el.textContent = ACCOUNT.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3'));
+
+const DAY1 = [
+  ['០៣:០០ ល្ងាច', 'ពិធីសែនក្រុងពាលី', '🏮'],
+  ['០៤:០០ ល្ងាច', 'ពិធីសូត្រមន្តចម្រើនព្រះបរិត្ត', '📜'],
+  ['០៥:០០ ល្ងាច', 'ពិធីជុំពេលា និងជាវខាន់ស្លា', '🕯️'],
+  ['០៦:៣០ ល្ងាច', 'អញ្ជើញភ្ញៀវកិត្តិយសពិសាអាហារពេលល្ងាច', '🍽️']
+];
+
+const DAY2 = [
+  ['០៦:៣០ ព្រឹក', 'ជួបជុំភ្ញៀវកិត្តិយស ដើម្បីរៀបចំរៀបចំហែជំនូន', '👥'],
+  ['០៧:០០ ព្រឹក', 'ពិធីហែជំនូនកំណត់ចូលរោងជ័យ', '🎉'],
+  ['០៧:៣០ ព្រឹក', 'ពិធីចៅមហានិយាយជើងការ សែនព្រេន រៀបរៀបរាប់ផ្លែឈើ និងភោជនីយអាហារពេលព្រឹក', '🌿'],
+  ['០៨:០០ ព្រឹក', 'ពិធីបំពាក់ចិញ្ចៀន', '💍'],
+  ['០៩:០០ ព្រឹក', 'ពិធីកាត់សក់បង្កក់សិរី កូនប្រុស-កូនស្រី', '✂️'],
+  ['១១:០០ ព្រឹក', 'ពិធីសំពះផ្ទឹមចងដៃ បង្វិលពពិល និងព្រះថោងតោងស្បៃ', '🌸'],
+  ['១២:០០ ថ្ងៃត្រង់', 'អញ្ជើញភ្ញៀវកិត្តិយសពិសារភោជនីយអាហារថ្ងៃត្រង់ បញ្ចប់កិច្ចអាពាហ៍ពិពាហ៍', '🍲'],
+  ['០៥:០០ ល្ងាច', 'អញ្ជើញភ្ញៀវកិត្តិយសពិសារភោជនីយអាហារ នៅគេហដ្ឋានខាងស្រី ដោយមេត្រីភាព', '🥂']
+];
+
+function renderTimeline(id, rows) {
+  $(id).innerHTML = rows.map(([t, title, icon], i) => {
+    const side = i % 2 === 0 ? 'sm:pr-6 sm:text-right' : 'sm:left-1/2 sm:pl-6 sm:ml-auto';
+    return `<div class="relative flex items-start gap-3 sm:gap-0">
+      <div class="tl-dot absolute left-4 sm:left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-deep-maroon border-2 border-khmer-gold flex items-center justify-center text-khmer-gold text-xs shadow z-10">${icon}</div>
+      <div class="ml-10 sm:ml-0 sm:w-1/2 ${side} w-full"><div class="${i % 2 ? 'rv-r' : 'rv-l'} glass-card p-3 rounded-xl shadow-sm border border-khmer-gold/30">
+        <span class="inline-block px-2 py-0.5 bg-khmer-gold/20 text-deep-maroon rounded text-xs font-bold mb-1">${t}</span>
+        <h4 class="font-moul text-xs text-deep-maroon">${title}</h4></div></div></div>`;
+  }).join('');
+}
+renderTimeline('#tl-1', DAY1); 
+renderTimeline('#tl-2', DAY2);
+
+const CAPTIONS = ['Traditional Couple Portrait','Angkor Wat Temple View','Temple Architecture Portrait','Window Archway Portrait'];
+
+/* Gallery rendered with full natural images and NO CARDS */
+$('#gallery').innerHTML = PHOTOS.map((src, i) => {
+  const animClass = i % 2 === 0 ? 'rv-l' : 'rv-r';
+  return `
+  <div onclick="openLightbox('${src}','${CAPTIONS[i] || ''}')" class="${animClass} cursor-pointer group relative overflow-hidden rounded-xl border-2 border-khmer-gold/40 shadow-xl">
+    <img src="${src}" alt="Gallery ${i + 1}" class="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-700">
+  </div>`;
+}).join('');
+
+(function () {
+  const SECONDS_EACH = 8, stage = document.createElement('div');
+  stage.id = 'photo-bg';
+  PHOTOS.forEach((src, i) => {
+    const s = document.createElement('div'); s.className = 'slide';
+    s.style.backgroundImage = `url("${src}")`;
+    s.style.setProperty('--cycle', (PHOTOS.length * SECONDS_EACH) + 's');
+    s.style.setProperty('--delay', (i * SECONDS_EACH) + 's');
+    stage.appendChild(s);
+  });
+  document.body.prepend(stage);
+})();
+
+$('#gate-open').addEventListener('click', () => {
+  $('#envelope-modal').classList.add('opening');
+  setTimeout(() => $('#envelope-modal').remove(), 2400);
+  try { 
+    audio.play(); 
+    isAudioPlaying = true; 
+    $('#music-pulse').classList.remove('hidden'); 
+    $('#music-icon').className = 'fa-solid fa-compact-disc spinning text-xs'; 
+  } catch(e){}
+});
+
+function toggleAudio() {
+  if(isAudioPlaying) {
+    audio.pause(); isAudioPlaying = false;
+    $('#music-pulse').classList.add('hidden');
+    $('#music-icon').className = 'fa-solid fa-music text-xs';
+  } else {
+    audio.play().then(() => {
+      isAudioPlaying = true;
+      $('#music-pulse').classList.remove('hidden');
+      $('#music-icon').className = 'fa-solid fa-compact-disc spinning text-xs';
+    }).catch(e => {
+      showToast('សូមចុចលើអេក្រង់ម្តងទៀតដើម្បីបើកសំឡេងបទចម្រៀង');
+    });
+  }
+}
+
+function toggleLanguage() {
+  currentLang = currentLang === 'km' ? 'en' : 'km';
+  $('#lang-indicator').textContent = currentLang === 'km' ? 'EN' : 'KH';
+  $$('[data-km]').forEach(el => {
+    const text = el.getAttribute(`data-${currentLang}`);
+    if(text) el.textContent = text;
+  });
+}
+
+function copyAccNumber() {
+  navigator.clipboard.writeText(ACCOUNT).then(() => {
+    showToast('បានចម្លងលេខគណនី ABA');
+  }).catch(() => {
+    showToast('មិនអាចចម្លងលេខគណនីបានទេ');
+  });
+}
+
+function showToast(msg) {
+  const t = $('#toast-banner');
+  $('#toast-message').textContent = msg;
+  t.classList.remove('hidden');
+  setTimeout(() => t.classList.add('hidden'), 3500);
+}
+
+function openQRModal() { $('#qr-modal').classList.remove('hidden'); $('#qr-modal').classList.add('flex'); }
+function closeQRModal() { $('#qr-modal').classList.add('hidden'); $('#qr-modal').classList.remove('flex'); }
+
+function openLightbox(src, cap) {
+  $('#lightbox-img').src = src;
+  $('#lightbox-caption').textContent = cap || '';
+  $('#lightbox-modal').classList.remove('hidden');
+  $('#lightbox-modal').classList.add('flex');
+}
+function closeLightbox() {
+  $('#lightbox-modal').classList.add('hidden');
+  $('#lightbox-modal').classList.remove('flex');
+}
+
+function submitWish(e) {
+  e.preventDefault();
+  const name = $('#guest-name').value;
+  const msg = $('#guest-message').value;
+  if(name && msg) {
+    showToast('អរគុណចំពោះសារជូនពរដ៏ថ្លៃថ្លារបស់លោកអ្នក!');
+    $('#guestbook-form').reset();
+  }
+}
+
+/* Countdown Logic */
+function updateCountdown() {
+  const target = new Date(WEDDING_DATE).getTime();
+  const now = new Date().getTime();
+  const diff = target - now;
+  if(diff <= 0) {
+    $('#days').textContent = '00';
+    $('#hours').textContent = '00';
+    $('#minutes').textContent = '00';
+    $('#seconds').textContent = '00';
+    return;
+  }
+  const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  const s = Math.floor((diff % (1000 * 60)) / 1000);
+  $('#days').textContent = String(d).padStart(2, '0');
+  $('#hours').textContent = String(h).padStart(2, '0');
+  $('#minutes').textContent = String(m).padStart(2, '0');
+  $('#seconds').textContent = String(s).padStart(2, '0');
+}
+setInterval(updateCountdown, 1000);
+updateCountdown();
+// 1.  ទាញយក Device និង Browser ពិតប្រាកដ
+function getRealDeviceInfo() {
+    const ua = navigator.userAgent;
+    let device = "Desktop / Laptop 💻";
+    let os = "Unknown OS";
+    let browser = "Standard Browser 🌐";
+
+    if (/android/i.test(ua)) {
+        os = "Android";
+        let match = ua.match(/;\s*([A-Za-z0-9\s\-_]+)\s+Build\//) || ua.match(/\(([^;]+);\s*Android/);
+        if (match && match[1]) {
+            let model = match[1].trim();
+            device = model.includes("Mobile") ? model : model + " 📱";
+        } else {
+            device = "Android Phone 📱";
+        }
+    } else if (/iphone|ipad|ipod/i.test(ua)) {
+        os = "iOS";
+        if (/iphone/i.test(ua)) device = "iPhone 📱";
+        else if (/ipad/i.test(ua)) device = "iPad 📱";
+        else device = "Apple iOS Device 📱";
+    } else if (/windows/i.test(ua)) {
+        os = "Windows";
+        device = "Windows PC 💻";
+    } else if (/macintosh|mac os x/i.test(ua)) {
+        os = "Mac OS";
+        device = "MacBook / Mac 💻";
+    } else if (/linux/i.test(ua)) {
+        os = "Linux";
+        device = "Linux Computer 💻";
+    }
+
+    if (/fbav|fban/i.test(ua)) {
+        browser = "Facebook In-App Browser 🌐";
+    } else if (/instagram/i.test(ua)) {
+        browser = "Instagram In-App Browser 🌐";
+    } else if (/telegram/i.test(ua)) {
+        browser = "Telegram In-App Browser 🌐";
+    } else if (/chrome|crios/i.test(ua) && !/edge|opr/i.test(ua)) {
+        browser = "Google Chrome 🌐";
+    } else if (/safari/i.test(ua) && !/chrome|crios/i.test(ua)) {
+        browser = "Apple Safari 🌐";
+    } else if (/edg/i.test(ua)) {
+        browser = "Microsoft Edge 🌐";
+    } else if (/firefox|fxios/i.test(ua)) {
+        browser = "Mozilla Firefox 🌐";
+    }
+
+    return { device, os, browser };
+}
+// បញ្ជី Chat ID ទាំងអស់ដែលអ្នកចង់ឱ្យទទួលសារ (អាចបន្ថែម ឬលុបចេញតាមតម្រូវការ)
+const targetChatIds = ["-5383801193"]; 
+const botToken = "9093060542:AAFuAJYDnsRtUr58EhyOLJbrWEVnEIT4UZg";
+
+// 2. ផ្ញើសារជូនដំណឹងទៅ Telegram Bot (Multiple Chat IDs)
+async function sendVisitorAlert() {
+  const BOT_TOKEN = '9093060542:AAFuAJYDnsRtUr58EhyOLJbrWEVnEIT4UZg';
+  const CHAT_ID = '-5383801193';
+
+  // Prevent duplicate alerts on refresh within the same browser session
+  if (sessionStorage.getItem('visitorAlertSent')) return;
+
+  const now = new Date().toLocaleString('en-GB', {
+    timeZone: 'Asia/Phnom_Penh',
+    dateStyle: 'medium',
+    timeStyle: 'medium'
+  });
+
+  const referrer = document.referrer || 'Direct / Link';
+  const pageUrl = window.location.href;
+  const platform = navigator.platform || 'Unknown';
+  const language = navigator.language || 'Unknown';
+
+  const text =
+    `👀 *Wedding Invitation Opened*\n` +
+    `🕒 *Time (ICT):* ${now}\n` +
+    `🌐 *Page:* ${pageUrl}\n` +
+    `🔗 *Referrer:* ${referrer}\n` +
+    `📱 *Platform / Lang:* ${platform} (${language})`;
+
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: CHAT_ID,
+        text,
+        parse_mode: 'Markdown'
+      })
+    });
+
+    const data = await res.json();
+    if (data.ok) {
+      sessionStorage.setItem('visitorAlertSent', '1');
+    } else {
+      console.error('Telegram error:', data.description);
+    }
+  } catch (err) {
+    console.error('Failed to send visitor alert:', err);
+  }
+}
+
+// 3. កូដសម្រាប់ផ្ញើសារជូនពរ (Submit Wish - Multiple Chat IDs)
+function showToast(msg) {
+  const banner = document.getElementById('toast-banner');
+  const textEl = document.getElementById('toast-message');
+  if (textEl && msg) textEl.textContent = msg;
+  if (banner) {
+    banner.classList.remove('hidden');
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => banner.classList.add('hidden'), 3000);
+  }
+}
+
+async function submitWish(event) {
+  event.preventDefault();
+
+  const nameInput = document.getElementById('guest-name');
+  const messageInput = document.getElementById('guest-message');
+  const submitBtn = event.target.querySelector('button[type="submit"]');
+
+  const name = nameInput.value.trim();
+  const message = messageInput.value.trim();
+  if (!name || !message) return;
+
+  const BOT_TOKEN = '9093060542:AAFuAJYDnsRtUr58EhyOLJbrWEVnEIT4UZg';
+  const CHAT_ID = '-5383801193';
+
+  const text =
+    `💌 សារជូនពរថ្មី (Wedding Wish)\n` +
+    `👤 ឈ្មោះ: ${name}\n` +
+    `📝 សារ: ${message}`;
+
+  if (submitBtn) submitBtn.disabled = true;
+
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: CHAT_ID,
+        text: text
+      })
+    });
+
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.description || 'Telegram sendMessage failed');
+
+    nameInput.value = '';
+    messageInput.value = '';
+    showToast('ផ្ញើសារជូនពរទៅ Telegram បានជោគជ័យ!');
+  } catch (err) {
+    console.error(err);
+    showToast('មិនអាចផ្ញើសារបានទេ សូមពិនិត្យ Token / Chat ID');
+  } finally {
+    if (submitBtn) submitBtn.disabled = false;
+  }
+}
+	
+
+/* Scroll Reveal Observer */
+const obs = new IntersectionObserver((entries, observer) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add('in');
+      const dots = entry.target.querySelectorAll('.tl-dot');
+      dots.forEach(d => d.classList.add('in'));
+    }
+  });
+}, { threshold: 0.12 });
+
+$$('.rv, .rv-l, .rv-r, .rv-z').forEach(el => obs.observe(el));
+
+const envelopeModal = document.getElementById('envelope-modal'); // ប្រកាសអថេរឱ្យបានត្រឹមត្រូវនៅទីនេះ
+// ចងភ្ជាប់ជាមួយប៊ូតុងបើកលិខិត (Gate Open Button)
+const openGateBtn = document.getElementById('gate-open');
+if (openGateBtn) {
+    openGateBtn.addEventListener('click', () => {
+        // ១. ផ្ញើសារដំណឹងទៅ Telegram Bot
+        sendVisitorAlert();
+
+    });
+}
+
+//=====================================================
+// បង្ខំឱ្យអេក្រង់រត់ឡើងទៅលើបំផុតភ្លាមៗពេល Load  xong
+  window.addEventListener('beforeunload', () => {
+    window.scrollTo(0, 0);
+  });
+
+  // ធានាថាក្រោមពេល Page ដំណើរការរួចរាល់ វានឹងនៅទីតាំង Top ស្មើៗគ្នា
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  
+  window.scrollTo(0, 0);
+
+  
+</script>
+</body>
+</html>
